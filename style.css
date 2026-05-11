@@ -1,0 +1,106 @@
+h1 {
+  font-family: "Cause", cursive;
+  font-weight: 600;
+  font-optical-sizing: auto;
+  font-style: normal;
+  color: #8c2bc8;
+  text-align: center;
+
+}
+
+body {
+  background-color: #f8ed8f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h2 {
+  font-family: "Cause", cursive;
+  font-weight: 500;
+  color: #a32bc8
+}
+
+p {
+  font-family: "Cause", cursive;
+  font-weight: 300;
+  text-align: center;
+}
+
+a {
+  font-family: "Cause", cursive;
+  font-weight: 400;
+  color: #bf7857;
+  text-decoration: none;
+  font-size: 50px;
+  text-shadow: 4px 4px 15px rgba(0,0,0,0.1);
+}
+
+a:hover {
+  color: #3e896c;
+}
+
+.card {
+  background-color: rgb(255, 255, 255);
+  padding: 30px;
+  width: 500px;
+  margin: 50px;
+  border-radius: 30px;
+  box-shadow: 4px 4px 15px rgba(0,0,0,0.3);
+}
+
+.clown {
+  border-radius: 300px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#btn_purple {
+  background-color: #bf7857;
+  padding: 10px;
+  color:rgb(255, 255, 255);
+  font-size: 20px;
+  border-radius: 10px;
+  box-shadow: 4px 4px 15px rgba(0,0,0,0.2);
+}
+
+.container {
+  text-align: center;
+  padding: 30px;
+  align-items: center;
+}
+
+
+#btn_purple:hover {
+  background-color: #3e896c;
+}
+
+.list_inline{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.list_inline li {
+  display: inline-block;
+  margin-right: 20px;
+}
+
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+}
